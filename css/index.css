@@ -50,12 +50,16 @@ p {
   transform: scale(1.1);
 }
 
-.minha-foto{
-  width: 40%;
-  position: relative;
-  
-
+.minha-foto {
+  width: 200px;        /* ajuste o tamanho da foto */
+  height: 200px;       /* mantém quadrado para o círculo ficar perfeito */
+  border-radius: 50%;  /* transforma em círculo */
+  object-fit: cover;   /* garante que a imagem não distorça */
+  border: 3px solid #0000B0; /* opcional: borda roxa */
+  box-shadow: 0 0 15px rgba(0,0,0,0.4); /* sombra bonita */
+  margin-top: 100px;
 }
+
 .botao-curriculo {
   cursor: pointer;
   margin-bottom: 10px;

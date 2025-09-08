@@ -9,6 +9,7 @@
 @media (min-width: 1024px) {
   .container-habilidades {
     grid-template-columns: repeat(4, 1fr); /* no máximo 4 por linha */
+    margin-top: 150px;
     
   }
 }
@@ -20,11 +21,11 @@
   backdrop-filter: blur(10px); /* Desfoque */
   -webkit-backdrop-filter: blur(10px); /* Suporte Safari */
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Linha sutil */
 }
 
 .card-habilidade:hover {
   transform: translateY(-8px);
-  box-shadow: 0 0 20px #0000B0; /* Glow mais forte no hover */
 }
 
 .card-habilidade img {
@@ -59,5 +60,5 @@
 .btn-certificado:hover {
   opacity: 0.9;
   transform: scale(1.05);
-  box-shadow: 0 0 15px rgba(138, 43, 226, 0.8);
+  box-shadow: 0 0 15px #333
 }
